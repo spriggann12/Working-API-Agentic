@@ -1,0 +1,12 @@
+{
+  "keys": [
+    "AIzaSyAprIjaPoNiBcttCO39FGOQli-ZSSD6WME",
+    "AIzaSyDVsUeG1dDkiuHQHSYHZej6nS4hBf_MYkE",
+    "AIzaSyCp6XQxawO00A3ee4SpWFXo8mc7caVGLOQ",
+    "AIzaSyDoqrD6UJBYsHTIHMNXmB5Q97iwAtvKDLw"
+  ],
+  "limits": {
+    "per_minute": 12,
+    "per_day": 45
+  }
+}

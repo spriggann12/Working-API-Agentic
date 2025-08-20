@@ -1,0 +1,14 @@
+aiohttp
+beautifulsoup4
+click
+cryptography
+fastapi
+jinja2
+loguru
+numpy
+playwright
+pyyaml
+requests
+scikit-learn
+torch
+uvicorn
